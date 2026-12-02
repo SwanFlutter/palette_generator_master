@@ -1,6 +1,5 @@
 // ignore_for_file: deprecated_member_use
 
-
 import 'package:material_ui/material_ui.dart';
 import 'package:palette_generator_master/palette_generator_master.dart';
 

@@ -2,7 +2,11 @@ import 'dart:ui' show Color;
 
 /// Represents a pair of colors that meet a specific contrast ratio.
 class AccessibleColorPair {
-  const AccessibleColorPair(this.foreground, this.background, this.contrastRatio);
+  const AccessibleColorPair(
+    this.foreground,
+    this.background,
+    this.contrastRatio,
+  );
 
   final Color foreground;
 

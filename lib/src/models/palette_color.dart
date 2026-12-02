@@ -18,5 +18,6 @@ class PaletteColorMaster {
   bool get isLight => luminance >= 0.5;
 
   @override
-  String toString() => 'PaletteColorMaster(color: $color, population: $population)';
+  String toString() =>
+      'PaletteColorMaster(color: $color, population: $population)';
 }
